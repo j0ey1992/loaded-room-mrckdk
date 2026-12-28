@@ -388,10 +388,10 @@ def houses():
     for i, c in enumerate('HOTEL'): words(c, (x0 + x1) / 2 - .84 + i * .42, y1 - .12, h + .62, .62, mat('neon#ff5f9e', '#ff5f9e', emit=1.45), 'right', .05, .02)
 
 def blimp():
-    c = mat('blimp', '#fff4e2', .35, coat=.5, ao=0); r = mat('coral', '#f0543f', .26, coat=.7, ao=0); q = 2.1; P = [(max(.01, .62 * math.sin(pi * t) ** .62), q * 2 * (t - .5)) for t in np.linspace(.0, 1, 40)]
+    c = mat('blimp', '#fff4e2', .35, coat=.5, ao=0); r = mat('coral', '#f0543f', .26, coat=.7, ao=0); q = 1.75; P = [(max(.01, .82 * math.sin(pi * t) * (1 + .12 * math.cos(pi * t + pi))), -q * math.cos(pi * t)) for t in np.linspace(.0, 1, 40)]
     o = lathe(P, 0, 0, 0, c, 56, cap=False); A = T(9.6, -4.4, 8.7, ry=pi / 2); o.matrix_world = A; o = lathe([(p + .012, z) for p, z in P[14:26]], 0, 0, 0, r, 56, cap=False); o.matrix_world = A
-    bx(9.0, 10.1, 4.2, 4.6, 7.8, 8.08, r, .08); bx(9.1, 10.0, 4.59, 4.61, 7.92, 8.02, mat('cabin', '#ffcf86', emit=2.2), 0)
-    for a in (0, pi / 2, pi, 1.5 * pi): o = extrude([(-2.1, .1), (-1.35, .42), (-1.75, .85), (-2.25, .85)][::-1], .05, 0, 0, 0, r, .015); o.matrix_world = T(9.6, -4.4, 8.7) @ T(rx=a) @ T(0, .025, 0, rx=pi / 2)
+    bx(9.0, 10.1, 4.2, 4.6, 7.62, 7.9, r, .08); bx(9.1, 10.0, 4.59, 4.61, 7.73, 7.84, mat('cabin', '#ffcf86', emit=2.2), 0)
+    for a in (0, pi / 2, pi, 1.5 * pi): o = extrude([(-1.72, .1), (-1.05, .5), (-1.45, .9), (-1.9, .9)][::-1], .05, 0, 0, 0, r, .015); o.matrix_world = T(9.6, -4.4, 8.7) @ T(rx=a) @ T(0, .025, 0, rx=pi / 2)
 
 def make():
     s = bpy.context.scene.render; pc = os.environ.get('PCT'); bd = os.environ.get('CROP')

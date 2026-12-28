@@ -12,7 +12,7 @@ objs = []
 def put(kind, x, y, rot=4, name=None, id=None, **k):
     n = sum(o['kind'] == kind and o.get('model') == k.get('model') for o in objs) + 1
     objs.append(dict(id=id or f"{k.get('model') or kind.lower()}-{n}", kind=kind, x=x, y=y, rot=rot, name=name or kind.title(), **k))
-put('spawn', 30, 34, 4, 'Entrance', 'start')
+put('spawn', 25, 31, 4, 'Entrance', 'start')
 if os.path.exists(os.path.join(P, 'source', 'pieces.py')) and '--stock' not in sys.argv:
     exec(open(os.path.join(P, 'source', 'pieces.py')).read())
 else:

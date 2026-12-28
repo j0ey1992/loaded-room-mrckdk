@@ -57,8 +57,8 @@
   {
    "id": "start",
    "kind": "spawn",
-   "x": 30,
-   "y": 34,
+   "x": 25,
+   "y": 31,
    "rot": 4,
    "name": "Entrance"
   },
@@ -110,34 +110,6 @@
    "x": 24,
    "y": 20,
    "rot": 4,
-   "name": "Gate seats",
-   "model": "gateseat",
-   "width": 3,
-   "depth": 1,
-   "height": 1.35,
-   "solid": true,
-   "seatHeight": 0.62
-  },
-  {
-   "id": "gateseat-5",
-   "kind": "model",
-   "x": 10,
-   "y": 22,
-   "rot": 0,
-   "name": "Gate seats",
-   "model": "gateseat",
-   "width": 3,
-   "depth": 1,
-   "height": 1.35,
-   "solid": true,
-   "seatHeight": 0.62
-  },
-  {
-   "id": "gateseat-6",
-   "kind": "model",
-   "x": 23,
-   "y": 22,
-   "rot": 0,
    "name": "Gate seats",
    "model": "gateseat",
    "width": 3,
@@ -269,8 +241,8 @@
   {
    "id": "trolley-1",
    "kind": "model",
-   "x": 20,
-   "y": 29,
+   "x": 24,
+   "y": 28,
    "rot": 4,
    "name": "Luggage trolley",
    "model": "trolley",
@@ -293,19 +265,6 @@
    "solid": true
   },
   {
-   "id": "trolley-3",
-   "kind": "model",
-   "x": 26,
-   "y": 29,
-   "rot": 6,
-   "name": "Luggage trolley",
-   "model": "trolley",
-   "width": 1,
-   "depth": 1,
-   "height": 1.35,
-   "solid": true
-  },
-  {
    "id": "sofa-1",
    "kind": "sofa",
    "x": 10,
@@ -318,14 +277,6 @@
    "kind": "plant",
    "x": 14,
    "y": 28,
-   "rot": 4,
-   "name": "Fern"
-  },
-  {
-   "id": "plant-2",
-   "kind": "plant",
-   "x": 26,
-   "y": 24,
    "rot": 4,
    "name": "Fern"
   },
@@ -397,15 +348,6 @@
    "on": true
   },
   {
-   "id": "light-4",
-   "kind": "light",
-   "x": 26,
-   "y": 30,
-   "rot": 4,
-   "name": "Street light",
-   "on": true
-  },
-  {
    "id": "globe-1",
    "kind": "model",
    "x": 30,
@@ -467,39 +409,38 @@
    "name": "Cafe chair"
   },
   {
-   "id": "bench-1",
-   "kind": "bench",
+   "id": "gateseat-5",
+   "kind": "model",
    "x": 27,
    "y": 26,
-   "rot": 4,
-   "name": "Bench"
+   "rot": 2,
+   "name": "Square seats",
+   "model": "gateseat",
+   "width": 3,
+   "depth": 1,
+   "height": 1.35,
+   "solid": true,
+   "seatHeight": 0.62
   },
   {
-   "id": "bench-2",
-   "kind": "bench",
+   "id": "gateseat-6",
+   "kind": "model",
    "x": 35,
-   "y": 26,
-   "rot": 4,
-   "name": "Bench"
+   "y": 25,
+   "rot": 6,
+   "name": "Square seats",
+   "model": "gateseat",
+   "width": 3,
+   "depth": 1,
+   "height": 1.35,
+   "solid": true,
+   "seatHeight": 0.62
   },
   {
    "id": "planter-5",
    "kind": "model",
    "x": 32,
    "y": 34,
-   "rot": 4,
-   "name": "Flower box",
-   "model": "planter",
-   "width": 3,
-   "depth": 1,
-   "height": 1.4,
-   "solid": true
-  },
-  {
-   "id": "planter-6",
-   "kind": "model",
-   "x": 27,
-   "y": 32,
    "rot": 4,
    "name": "Flower box",
    "model": "planter",
@@ -520,28 +461,12 @@
    "id": "palm-4",
    "kind": "palm",
    "x": 27,
-   "y": 34,
-   "rot": 4,
-   "name": "Palm"
-  },
-  {
-   "id": "palm-5",
-   "kind": "palm",
-   "x": 35,
-   "y": 30,
-   "rot": 4,
-   "name": "Palm"
-  },
-  {
-   "id": "palm-6",
-   "kind": "palm",
-   "x": 27,
    "y": 24,
    "rot": 4,
    "name": "Palm"
   },
   {
-   "id": "light-5",
+   "id": "light-4",
    "kind": "light",
    "x": 35,
    "y": 23,
@@ -550,7 +475,7 @@
    "on": true
   },
   {
-   "id": "light-6",
+   "id": "light-5",
    "kind": "light",
    "x": 35,
    "y": 32,
@@ -559,9 +484,9 @@
    "on": true
   },
   {
-   "id": "light-7",
+   "id": "light-6",
    "kind": "light",
-   "x": 28,
+   "x": 27,
    "y": 30,
    "rot": 4,
    "name": "Street light",
