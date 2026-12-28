@@ -1,18 +1,18 @@
 """The plan of the airport: rows, and where everything stands. python3 source/layout.py writes world.json."""
 import json, os, sys
 P = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
-W, D = 42, 38
+W, D = 42, 41
 def level(x, y):
-    if 9 <= x <= 26 and 17 <= y <= 20: return '1'      # the gates, one step up along the big window
-    if 9 <= x <= 35 and 21 <= y <= 31: return '0'      # hall, street
-    if 27 <= x <= 35 and 17 <= y <= 20: return '0'     # city square
+    if 9 <= x <= 26 and 20 <= y <= 23: return '1'      # the gates, one step up along the big window
+    if 9 <= x <= 35 and 24 <= y <= 34: return '0'      # hall, street
+    if 27 <= x <= 35 and 20 <= y <= 23: return '0'     # city square
     return 'x'
 rows = [''.join(level(x, y) for x in range(W)) for y in range(D)]
 objs = []
 def put(kind, x, y, rot=4, name=None, id=None, **k):
     n = sum(o['kind'] == kind and o.get('model') == k.get('model') for o in objs) + 1
     objs.append(dict(id=id or f"{k.get('model') or kind.lower()}-{n}", kind=kind, x=x, y=y, rot=rot, name=name or kind.title(), **k))
-put('spawn', 30, 31, 4, 'Entrance', 'start')
+put('spawn', 30, 34, 4, 'Entrance', 'start')
 if os.path.exists(os.path.join(P, 'source', 'pieces.py')) and '--stock' not in sys.argv:
     exec(open(os.path.join(P, 'source', 'pieces.py')).read())
 else:

@@ -9,8 +9,11 @@
  "points": 25,
  "palette": "sunset",
  "surface": "marble",
- "skyline": true,
+ "skyline": false,
  "rows": [
+  "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
@@ -55,103 +58,322 @@
    "id": "start",
    "kind": "spawn",
    "x": 30,
-   "y": 31,
+   "y": 34,
    "rot": 4,
    "name": "Entrance"
+  },
+  {
+   "id": "gateseat-1",
+   "kind": "model",
+   "x": 10,
+   "y": 20,
+   "rot": 4,
+   "name": "Gate seats",
+   "model": "gateseat",
+   "width": 3,
+   "depth": 1,
+   "height": 1.35,
+   "solid": true,
+   "seatHeight": 0.62
+  },
+  {
+   "id": "gateseat-2",
+   "kind": "model",
+   "x": 13,
+   "y": 20,
+   "rot": 4,
+   "name": "Gate seats",
+   "model": "gateseat",
+   "width": 3,
+   "depth": 1,
+   "height": 1.35,
+   "solid": true,
+   "seatHeight": 0.62
+  },
+  {
+   "id": "gateseat-3",
+   "kind": "model",
+   "x": 21,
+   "y": 20,
+   "rot": 4,
+   "name": "Gate seats",
+   "model": "gateseat",
+   "width": 3,
+   "depth": 1,
+   "height": 1.35,
+   "solid": true,
+   "seatHeight": 0.62
+  },
+  {
+   "id": "gateseat-4",
+   "kind": "model",
+   "x": 24,
+   "y": 20,
+   "rot": 4,
+   "name": "Gate seats",
+   "model": "gateseat",
+   "width": 3,
+   "depth": 1,
+   "height": 1.35,
+   "solid": true,
+   "seatHeight": 0.62
+  },
+  {
+   "id": "gateseat-5",
+   "kind": "model",
+   "x": 10,
+   "y": 22,
+   "rot": 0,
+   "name": "Gate seats",
+   "model": "gateseat",
+   "width": 3,
+   "depth": 1,
+   "height": 1.35,
+   "solid": true,
+   "seatHeight": 0.62
+  },
+  {
+   "id": "gateseat-6",
+   "kind": "model",
+   "x": 23,
+   "y": 22,
+   "rot": 0,
+   "name": "Gate seats",
+   "model": "gateseat",
+   "width": 3,
+   "depth": 1,
+   "height": 1.35,
+   "solid": true,
+   "seatHeight": 0.62
+  },
+  {
+   "id": "planter-1",
+   "kind": "model",
+   "x": 9,
+   "y": 23,
+   "rot": 4,
+   "name": "Flower box",
+   "model": "planter",
+   "width": 3,
+   "depth": 1,
+   "height": 1.4,
+   "solid": true
+  },
+  {
+   "id": "planter-2",
+   "kind": "model",
+   "x": 12,
+   "y": 23,
+   "rot": 4,
+   "name": "Flower box",
+   "model": "planter",
+   "width": 3,
+   "depth": 1,
+   "height": 1.4,
+   "solid": true
+  },
+  {
+   "id": "planter-3",
+   "kind": "model",
+   "x": 20,
+   "y": 23,
+   "rot": 4,
+   "name": "Flower box",
+   "model": "planter",
+   "width": 3,
+   "depth": 1,
+   "height": 1.4,
+   "solid": true
+  },
+  {
+   "id": "planter-4",
+   "kind": "model",
+   "x": 23,
+   "y": 23,
+   "rot": 4,
+   "name": "Flower box",
+   "model": "planter",
+   "width": 3,
+   "depth": 1,
+   "height": 1.4,
+   "solid": true
+  },
+  {
+   "id": "palm-1",
+   "kind": "palm",
+   "x": 26,
+   "y": 22,
+   "rot": 4,
+   "name": "Palm"
+  },
+  {
+   "id": "palm-2",
+   "kind": "palm",
+   "x": 9,
+   "y": 20,
+   "rot": 4,
+   "name": "Palm"
+  },
+  {
+   "id": "desk-1",
+   "kind": "model",
+   "x": 10,
+   "y": 25,
+   "rot": 4,
+   "name": "Check-in desk 1",
+   "model": "desk",
+   "width": 3,
+   "depth": 1,
+   "height": 1.95,
+   "solid": true
+  },
+  {
+   "id": "desk-2",
+   "kind": "model",
+   "x": 13,
+   "y": 25,
+   "rot": 4,
+   "name": "Check-in desk 2",
+   "model": "desk",
+   "width": 3,
+   "depth": 1,
+   "height": 1.95,
+   "solid": true
+  },
+  {
+   "id": "scanner-1",
+   "kind": "model",
+   "x": 15,
+   "y": 27,
+   "rot": 2,
+   "name": "Security",
+   "model": "scanner",
+   "width": 3,
+   "depth": 1,
+   "height": 1.85,
+   "solid": true
+  },
+  {
+   "id": "carousel-1",
+   "kind": "model",
+   "x": 21,
+   "y": 25,
+   "rot": 4,
+   "name": "Baggage belt",
+   "model": "carousel",
+   "width": 5,
+   "depth": 3,
+   "height": 2.3,
+   "solid": true
+  },
+  {
+   "id": "trolley-1",
+   "kind": "model",
+   "x": 20,
+   "y": 29,
+   "rot": 4,
+   "name": "Luggage trolley",
+   "model": "trolley",
+   "width": 1,
+   "depth": 1,
+   "height": 1.35,
+   "solid": true
+  },
+  {
+   "id": "trolley-2",
+   "kind": "model",
+   "x": 9,
+   "y": 28,
+   "rot": 2,
+   "name": "Luggage trolley",
+   "model": "trolley",
+   "width": 1,
+   "depth": 1,
+   "height": 1.35,
+   "solid": true
+  },
+  {
+   "id": "trolley-3",
+   "kind": "model",
+   "x": 26,
+   "y": 29,
+   "rot": 6,
+   "name": "Luggage trolley",
+   "model": "trolley",
+   "width": 1,
+   "depth": 1,
+   "height": 1.35,
+   "solid": true
   },
   {
    "id": "sofa-1",
    "kind": "sofa",
    "x": 10,
-   "y": 18,
+   "y": 28,
    "rot": 4,
-   "name": "Gate seats"
+   "name": "Waiting sofa"
   },
   {
-   "id": "sofa-2",
-   "kind": "sofa",
+   "id": "plant-1",
+   "kind": "plant",
    "x": 14,
-   "y": 18,
+   "y": 28,
    "rot": 4,
-   "name": "Gate seats"
+   "name": "Fern"
   },
   {
-   "id": "sofa-3",
-   "kind": "sofa",
-   "x": 18,
-   "y": 18,
+   "id": "plant-2",
+   "kind": "plant",
+   "x": 26,
+   "y": 24,
    "rot": 4,
-   "name": "Gate seats"
+   "name": "Fern"
   },
   {
-   "id": "sofa-4",
-   "kind": "sofa",
-   "x": 22,
-   "y": 18,
+   "id": "taxi-1",
+   "kind": "model",
+   "x": 9,
+   "y": 31,
    "rot": 4,
-   "name": "Gate seats"
+   "name": "Taxi",
+   "model": "taxi",
+   "width": 4,
+   "depth": 2,
+   "height": 1.95,
+   "solid": true
   },
   {
-   "id": "bar-1",
-   "kind": "bar",
-   "x": 11,
-   "y": 22,
+   "id": "taxi-2",
+   "kind": "model",
+   "x": 14,
+   "y": 31,
    "rot": 4,
-   "name": "Check-in desk"
+   "name": "Taxi",
+   "model": "taxi",
+   "width": 4,
+   "depth": 2,
+   "height": 1.95,
+   "solid": true
   },
   {
-   "id": "bar-2",
-   "kind": "bar",
-   "x": 15,
-   "y": 22,
+   "id": "buggy-1",
+   "kind": "model",
+   "x": 19,
+   "y": 32,
    "rot": 4,
-   "name": "Check-in desk"
-  },
-  {
-   "id": "bar-3",
-   "kind": "bar",
-   "x": 20,
-   "y": 22,
-   "rot": 4,
-   "name": "Check-in desk"
-  },
-  {
-   "id": "roadster-1",
-   "kind": "roadster",
-   "x": 13,
-   "y": 29,
-   "rot": 4,
-   "name": "Taxi"
-  },
-  {
-   "id": "roadster-2",
-   "kind": "roadster",
-   "x": 20,
-   "y": 29,
-   "rot": 4,
-   "name": "Taxi"
-  },
-  {
-   "id": "tree-1",
-   "kind": "tree",
-   "x": 28,
-   "y": 18,
-   "rot": 4,
-   "name": "Palm"
-  },
-  {
-   "id": "tree-2",
-   "kind": "tree",
-   "x": 33,
-   "y": 18,
-   "rot": 4,
-   "name": "Palm"
+   "name": "Airport buggy",
+   "model": "buggy",
+   "width": 3,
+   "depth": 2,
+   "height": 1.3,
+   "solid": true,
+   "seatHeight": 0.7
   },
   {
    "id": "light-1",
    "kind": "light",
    "x": 9,
-   "y": 27,
+   "y": 30,
    "rot": 4,
    "name": "Street light",
    "on": true
@@ -159,8 +381,8 @@
   {
    "id": "light-2",
    "kind": "light",
-   "x": 17,
-   "y": 27,
+   "x": 15,
+   "y": 30,
    "rot": 4,
    "name": "Street light",
    "on": true
@@ -168,8 +390,8 @@
   {
    "id": "light-3",
    "kind": "light",
-   "x": 25,
-   "y": 27,
+   "x": 21,
+   "y": 30,
    "rot": 4,
    "name": "Street light",
    "on": true
@@ -177,11 +399,195 @@
   {
    "id": "light-4",
    "kind": "light",
-   "x": 35,
-   "y": 24,
+   "x": 26,
+   "y": 30,
    "rot": 4,
    "name": "Street light",
    "on": true
+  },
+  {
+   "id": "globe-1",
+   "kind": "model",
+   "x": 30,
+   "y": 26,
+   "rot": 4,
+   "name": "Globe fountain",
+   "model": "globe",
+   "width": 3,
+   "depth": 3,
+   "height": 3.9,
+   "solid": true
+  },
+  {
+   "id": "table-1",
+   "kind": "table",
+   "x": 28,
+   "y": 21,
+   "rot": 4,
+   "name": "Cafe table"
+  },
+  {
+   "id": "chair-1",
+   "kind": "chair",
+   "x": 27,
+   "y": 21,
+   "rot": 2,
+   "name": "Cafe chair"
+  },
+  {
+   "id": "chair-2",
+   "kind": "chair",
+   "x": 28,
+   "y": 22,
+   "rot": 0,
+   "name": "Cafe chair"
+  },
+  {
+   "id": "table-2",
+   "kind": "table",
+   "x": 31,
+   "y": 21,
+   "rot": 4,
+   "name": "Cafe table"
+  },
+  {
+   "id": "chair-3",
+   "kind": "chair",
+   "x": 33,
+   "y": 21,
+   "rot": 6,
+   "name": "Cafe chair"
+  },
+  {
+   "id": "chair-4",
+   "kind": "chair",
+   "x": 31,
+   "y": 22,
+   "rot": 0,
+   "name": "Cafe chair"
+  },
+  {
+   "id": "bench-1",
+   "kind": "bench",
+   "x": 27,
+   "y": 26,
+   "rot": 4,
+   "name": "Bench"
+  },
+  {
+   "id": "bench-2",
+   "kind": "bench",
+   "x": 35,
+   "y": 26,
+   "rot": 4,
+   "name": "Bench"
+  },
+  {
+   "id": "planter-5",
+   "kind": "model",
+   "x": 32,
+   "y": 34,
+   "rot": 4,
+   "name": "Flower box",
+   "model": "planter",
+   "width": 3,
+   "depth": 1,
+   "height": 1.4,
+   "solid": true
+  },
+  {
+   "id": "planter-6",
+   "kind": "model",
+   "x": 27,
+   "y": 32,
+   "rot": 4,
+   "name": "Flower box",
+   "model": "planter",
+   "width": 3,
+   "depth": 1,
+   "height": 1.4,
+   "solid": true
+  },
+  {
+   "id": "palm-3",
+   "kind": "palm",
+   "x": 35,
+   "y": 34,
+   "rot": 4,
+   "name": "Palm"
+  },
+  {
+   "id": "palm-4",
+   "kind": "palm",
+   "x": 27,
+   "y": 34,
+   "rot": 4,
+   "name": "Palm"
+  },
+  {
+   "id": "palm-5",
+   "kind": "palm",
+   "x": 35,
+   "y": 30,
+   "rot": 4,
+   "name": "Palm"
+  },
+  {
+   "id": "palm-6",
+   "kind": "palm",
+   "x": 27,
+   "y": 24,
+   "rot": 4,
+   "name": "Palm"
+  },
+  {
+   "id": "light-5",
+   "kind": "light",
+   "x": 35,
+   "y": 23,
+   "rot": 4,
+   "name": "Street light",
+   "on": true
+  },
+  {
+   "id": "light-6",
+   "kind": "light",
+   "x": 35,
+   "y": 32,
+   "rot": 4,
+   "name": "Street light",
+   "on": true
+  },
+  {
+   "id": "light-7",
+   "kind": "light",
+   "x": 28,
+   "y": 30,
+   "rot": 4,
+   "name": "Street light",
+   "on": true
+  }
+ ],
+ "shell": "room",
+ "people": [
+  "rook",
+  "lioness",
+  "sola",
+  "cub"
+ ],
+ "stock": [
+  {
+   "id": "jet",
+   "kind": "model",
+   "model": "jet",
+   "x": 0,
+   "y": 0,
+   "rot": 4,
+   "name": "Jet",
+   "solid": true,
+   "width": 7,
+   "depth": 7,
+   "height": 4.5
   }
  ]
 }
