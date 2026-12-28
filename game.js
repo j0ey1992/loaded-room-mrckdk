@@ -15,7 +15,7 @@ function fly(){
   Loaded.move("jet",flights%2?{x:48,y,z:10}:{x:-8,y:14,z:10},11,"line")
   Loaded.sound("whoosh",.6,.4)
 }
-const stroll=[[29,29],[33,29],[33,24],[29,24]]
+const stroll=[[29,29],[33,29],[33,23],[29,23]]
 Loaded.on("arrived",({id})=>{if(id==="jet"){Loaded.remove("jet");flying=false;next=16}})
 Loaded.on("tick",({dt})=>{
   if(!flying&&(next-=dt)<0)fly()

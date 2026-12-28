@@ -15,7 +15,7 @@ for x in (9, 15, 21): put('light', x, 30, 4, 'Street light', on=True)
 # the square
 own('globe', 'Globe fountain', 30, 26)
 for x, y in ((28, 21), (31, 21)): put('table', x, y, 4, 'Cafe table'); put('chair', x - 1 if x == 28 else x + 2, y, 2 if x == 28 else 6, 'Cafe chair'); put('chair', x, y + 1, 0, 'Cafe chair'); 
-own('gateseat', 'Square seats', 27, 26, 2); own('gateseat', 'Square seats', 35, 25, 6)
+own('gateseat', 'Square seats', 27, 26, 2); own('gateseat', 'Square seats', 30, 24, 4)
 own('planter', 'Flower box', 32, 34); 
 put('palm', 35, 34, 4, 'Palm'); put('palm', 27, 24, 4, 'Palm')
 for x, y in ((35, 23), (35, 32), (27, 30)): put('light', x, y, 4, 'Street light', on=True)

@@ -425,9 +425,9 @@
   {
    "id": "gateseat-6",
    "kind": "model",
-   "x": 35,
-   "y": 25,
-   "rot": 6,
+   "x": 30,
+   "y": 24,
+   "rot": 4,
    "name": "Square seats",
    "model": "gateseat",
    "width": 3,
